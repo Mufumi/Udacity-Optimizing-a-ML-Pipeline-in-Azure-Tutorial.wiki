@@ -4,6 +4,8 @@ Assistance on project can be found on https://github.com/Azure/MachineLearningNo
 
 ## Auto-ML documentation is found at:
 
+Basic Auto-ML configuration is found at: https://docs.microsoft.com/en-us/python/api/overview/azure/ml/?view=azure-ml-py
+
 https://docs.microsoft.com/en-us/azure/machine-learning/how-to-configure-auto-train
 
 ## Choice for Auto ML metrics is guided using the following methods:
