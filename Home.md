@@ -12,6 +12,10 @@ Sklearn is deprecated on Azure. Using Script Run Config to manage libraries can 
 
 https://docs.microsoft.com/en-us/azure/machine-learning/how-to-train-scikit-learn?view=azure-ml-py
 
+Hyperparameter tuning documentation is found at
+
+https://docs.microsoft.com/en-us/azure/machine-learning/how-to-tune-hyperparameters
+
 ## Auto-ML documentation is found at:
 
 Basic Auto-ML configuration is found at: https://docs.microsoft.com/en-us/python/api/overview/azure/ml/?view=azure-ml-py
